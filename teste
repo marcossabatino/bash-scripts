@@ -1,0 +1,23 @@
+#!/usr/bin/python3
+'''
+b=float(input("Digite o valor do raio: "))
+h=float(input("Digite o valor da altura:"))
+area=(b*h)/2
+print("A área do triângulo é:",area)
+'''
+'''
+grausF=float(input("Digite a quantidade de graus Fahrenheit:"))
+grausC=(grausF-32)/1.8
+print("A quantidade de graus Celsius é: ",grausC)
+'''
+
+import math
+r=float(input("Digite o valor do raio:"))
+area=math.pi*r**2
+print("A área do círculo é","%.3f"%area)
+
+
+if area>20:
+    print("O número é grande")
+else:
+ print("O número é pequeno")
